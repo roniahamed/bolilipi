@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>BoliLipi</title>
+<link rel="stylesheet" href="style.css">
+<header><img src="48.png" width="30" alt="">BoliLipi
+<select aria-label="Speech language" id="language">
+<option value="bn-BD">বাংলা (BD)</option><option value="bn-IN">বাংলা (IN)</option>
+<option value="en-US">English (US)</option><option value="en-GB">English (UK)</option><option value="en-IN">English (IN)</option>
+</select></header>
+<main>
+<div class="sound">
+<button id="mic" aria-label="Start dictation" disabled>
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-3 0h6"/></svg></button>
+</div>
+<strong id="title">Start dictation</strong>
+<p id="status" role="status">Choose a language and tap the mic.</p>
+<div class="draft"><div><label for="words">Draft</label><button id="clear" disabled>Clear</button></div>
+<textarea id="words" rows="4" placeholder="Your words will appear here…" dir="auto"></textarea></div>
+<div class="actions">
+<button id="copy" disabled><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="7" width="11" height="11" rx="2"/><path d="M4 13H3q-1 0-1-2V4q0-2 2-2h7q2 0 2 2v1"/></svg>Copy</button>
+<button id="insert" disabled>Insert text <span aria-hidden="true">↵</span></button>
+</div>
+<footer>Chrome may send audio for online recognition. <a href="setup.html" target="_blank">Mic setup</a></footer>
+</main>
+<script src="popup.js"></script>
+</html>

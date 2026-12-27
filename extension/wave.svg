@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 64">
+<linearGradient id="sea"><stop stop-color="#9ee4cf"/><stop offset="1" stop-color="#008277"/></linearGradient>
+<path stroke="url(#sea)" stroke-width="4" stroke-linecap="round" d="M2 31v2m7-6v10m7-15v20m7-13v6m7-21v36m7-27v18m7-40v62m7-49v36m7-28v20m7-14v8m7-18v28m7-37v46m7-32v18m7-15v12m7-8v4"/>
+</svg>
