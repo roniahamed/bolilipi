@@ -7,6 +7,15 @@
 <select aria-label="Speech language" id="language">
 <option value="bn-BD">বাংলা (BD)</option><option value="bn-IN">বাংলা (IN)</option>
 <option value="en-US">English (US)</option><option value="en-GB">English (UK)</option><option value="en-IN">English (IN)</option>
+<option value="banglish">Banglish</option><option value="hi-IN">हिन्दी</option>
+<option value="ar-SA">العربية (SA)</option><option value="ar-EG">العربية (EG)</option>
+<option value="ur-PK">اردو</option><option value="es-ES">Español</option>
+<option value="fr-FR">Français</option><option value="de-DE">Deutsch</option>
+<option value="pt-BR">Português</option><option value="it-IT">Italiano</option>
+<option value="ja-JP">日本語</option><option value="zh-CN">中文</option>
+<option value="ko-KR">한국어</option><option value="tr-TR">Türkçe</option>
+<option value="ne-NP">नेपाली</option><option value="ta-IN">தமிழ்</option>
+<option value="mr-IN">मराठी</option><option value="id-ID">Indonesia</option>
 </select></header>
 <main>
 <div class="sound">
@@ -15,7 +24,9 @@
 </div>
 <strong id="title">Start dictation</strong>
 <p id="status" role="status">Choose a language and tap the mic.</p>
-<div class="draft"><div><label for="words">Draft</label><button id="clear" disabled>Clear</button></div>
+<div class="settings"><label><input type="checkbox" id="direct" checked> Live typing</label>
+<label><input type="checkbox" id="punctuate" checked> Auto punctuation</label></div>
+<div class="draft"><div><label for="words" id="label">Transcript</label><button id="clear" disabled>Clear</button></div>
 <textarea id="words" rows="4" placeholder="Your words will appear here…" dir="auto"></textarea></div>
 <div class="actions">
 <button id="copy" disabled><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="7" width="11" height="11" rx="2"/><path d="M4 13H3q-1 0-1-2V4q0-2 2-2h7q2 0 2 2v1"/></svg>Copy</button>
@@ -23,5 +34,6 @@
 </div>
 <footer>Chrome may send audio for online recognition. <a href="setup.html" target="_blank">Mic setup</a></footer>
 </main>
+<script src="format.js"></script>
 <script src="popup.js"></script>
 </html>

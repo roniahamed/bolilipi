@@ -27,3 +27,8 @@ button:disabled{opacity:.55;cursor:default}
 button:enabled:hover{filter:brightness(.92)}
 footer{font-size:11px;margin:14px 0 0}
 a{color:#006f66}
+.settings{display:flex;justify-content:space-between;margin:0 0 12px;font-size:13px;font-weight:600}
+.settings label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.settings input{accent-color:#006f66;width:16px;height:16px}
+[hidden]{display:none}
+#copy{flex:1}

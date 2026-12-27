@@ -6,9 +6,10 @@ paper #ffffff, live coral #b53442.
     waveform mark   BoliLipi          language ▾
                ∿∿∿  (mic)  ∿∿∿
                    Start dictation
-    Draft                                Clear
-    | editable text                          |
-    Copy                         Insert text ↵
+    Live typing ✓          Auto punctuation ✓
+    Transcript                           Clear
+    | live text                              |
+                      Copy
 
 Center the voice control between mirrored strokes. Left-align the draft.
 A floating mic on every site would overlap chat controls and require broad access.

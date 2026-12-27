@@ -1,5 +1,5 @@
 # BoliLipi
-বাংলা বা ইংরেজিতে বলুন, লেখা দেখে নিন, তারপর চ্যাট বা ফর্মে বসান।
+কথা বলুন, চ্যাটে সরাসরি লেখা উঠবে। পাঠানোর আগে দেখে নিন।
 
 ![BoliLipi showing a Bangla draft](docs/store.png)
 
@@ -9,15 +9,33 @@
 
 1. Unzip **BoliLipi.zip** into a permanent folder. Open `chrome://extensions`, enable Developer mode and choose **Load unpacked**. Select the folder containing manifest.json (from source, choose `extension/`).
 2. Pin BoliLipi. Open **Mic setup**, check the microphone and allow access. Return to your website.
-3. Place the cursor or select text. Click BoliLipi or press **Alt+Shift+B** (Option+Shift+B on Mac). Reassign conflicts at `chrome://extensions/shortcuts`.
-4. Choose Bangla (Bangladesh or India) or English (US, UK or India). Press the mic, speak, then stop. Edit and choose **Insert text** or **Copy** before closing. The popup forgets drafts when closed. BoliLipi never presses Send.
+3. Focus your chat or select text to replace. On boimix.com, a single visible chat composer can also be detected when the page body has focus. Click BoliLipi or press **Alt+Shift+B** (Option+Shift+B on Mac). Reassign conflicts at `chrome://extensions/shortcuts`.
+4. Choose your language and tap the mic. Keep the popup open as you speak. Stop to finish. Standard inputs update live. Rich editors receive completed phrases. Review in the site and send yourself.
+5. Turn off **Live typing** before recording to use draft mode instead. Copy or insert before closing the popup.
+
+## Languages and punctuation
+
+Choose Bangla, Banglish, English, Hindi, Arabic, Urdu, Spanish, French, German, Portuguese, Italian, Japanese, Chinese, Korean, Turkish, Nepali, Tamil, Marathi or Indonesian. Banglish converts recognized Bengali script to approximate Latin spelling locally. It does not automatically switch recognition languages.
+
+Auto punctuation uses speech segment endings and common question patterns in Bangla, Hindi, Arabic, English, Urdu, Spanish, French and German. It can guess incorrectly. Turn it off to skip inferred marks. Spoken commands and punctuation returned by Chrome still work.
+
+| Say | Result |
+| --- | --- |
+| তুমি কেমন আছো | তুমি কেমন আছো? |
+| তুমি কেমন আছো (Banglish) | tumi kemon acho? |
+| হ্যালো কমা আপনি কি আসবেন প্রশ্নবোধক চিহ্ন | হ্যালো, আপনি কি আসবেন? |
+| hello comma how are you | hello, how are you? |
+| आप कैसे हैं | आप कैसे हैं? |
+| كيف حالك | كيف حالك؟ |
+
+Try **দাঁড়ি**, **বিস্ময়বোধক চিহ্ন**, **নতুন লাইন**, **full stop**, **exclamation mark**, **colon**, **semicolon** or **new line**. Single-line fields use a space for line breaks. Live text can be read by the site before you send it.
 
 Chrome may use an online speech service. Availability and accuracy vary by language and browser. Standard text fields, text areas and editable HTML are supported. Password and read-only inputs are excluded. Use Copy for restricted pages, embedded third-party frames and custom editors. Check the destination before sending.
 
 ## Development
 
-Manifest V3. No build step or runtime dependencies. The activeTab and scripting permissions check and edit the focused field only on invocation. Storage remembers the selected language.
+Manifest V3. No build step or runtime dependencies. The activeTab and scripting permissions check and edit the focused field only on invocation. Storage remembers language and typing settings.
 
-With Playwright and its Chromium installed, run `node tests/browser.cjs` from the repository root. Set CHROMIUM to override the executable. Tests use a temporary extension copy with localhost permission, fake microphone and simulated speech results. For a live check, dictate a sentence in each language using desktop Chrome and verify caret placement, undo and copy on your target site.
+Run `node tests/format.cjs` for formatting checks. With Playwright and its Chromium installed, run `node tests/browser.cjs` from the repository root. Set CHROMIUM to override the executable. Tests use a temporary extension copy with local fixtures, intercepted BoiMix routes, fake microphone and simulated speech results. For a live check, dictate a sentence in each language using desktop Chrome and verify caret placement, undo and copy on your target site.
 
 Package with `(cd extension && zip -X ../BoliLipi.zip *)`.

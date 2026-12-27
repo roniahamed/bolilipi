@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "BoliLipi – Bangla & English Voice Typing",
-  "version": "1.0.0",
-  "description": "Dictate in Bangla or English, edit your words and insert them into a focused chat, email or form field.",
+  "name": "BoliLipi – Live Voice Typing",
+  "version": "1.1.0",
+  "description": "Type by voice directly in chats and forms with Bangla, Banglish, English, Hindi, Arabic and more.",
   "permissions": ["activeTab", "scripting", "storage"],
   "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
   "action": {"default_popup":"popup.html","default_title":"BoliLipi · Voice typing"},
